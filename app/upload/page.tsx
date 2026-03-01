@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 
 export default function UploadPage() {
   const [loading, setLoading] = useState<'cities' | 'salaries' | 'calculate' | null>(null)
@@ -66,7 +67,7 @@ export default function UploadPage() {
       <div className="container mx-auto px-4 py-12">
         <div className="max-w-2xl mx-auto">
           {/* 返回链接 */}
-          <a
+          <Link
             href="/"
             className="inline-flex items-center text-gray-600 hover:text-gray-800 mb-8 transition-colors"
           >
@@ -84,7 +85,7 @@ export default function UploadPage() {
               />
             </svg>
             返回首页
-          </a>
+          </Link>
 
           <h1 className="text-3xl font-bold text-gray-800 mb-8">数据上传与操作</h1>
 

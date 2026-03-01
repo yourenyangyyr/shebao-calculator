@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import Link from 'next/link'
 
 interface Result {
   id: number
@@ -47,7 +48,7 @@ export default function ResultsPage() {
       <div className="container mx-auto px-4 py-12">
         <div className="max-w-5xl mx-auto">
           {/* 返回链接 */}
-          <a
+          <Link
             href="/"
             className="inline-flex items-center text-gray-600 hover:text-gray-800 mb-8 transition-colors"
           >
@@ -65,7 +66,7 @@ export default function ResultsPage() {
               />
             </svg>
             返回首页
-          </a>
+          </Link>
 
           <h1 className="text-3xl font-bold text-gray-800 mb-8">计算结果</h1>
 
@@ -118,12 +119,12 @@ export default function ResultsPage() {
                 />
               </svg>
               <p className="text-gray-600 mb-4">暂无计算结果</p>
-              <a
+              <Link
                 href="/upload"
                 className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg transition-colors"
               >
                 去上传数据
-              </a>
+              </Link>
             </div>
           ) : (
             <div className="bg-white rounded-xl shadow-lg overflow-hidden">
